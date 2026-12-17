@@ -1,0 +1,160 @@
+/* ============================================================
+   Hoja de estilos de SonrisaSur (tema dental: turquesa y blanco)
+   ============================================================ */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-base: #e6f6f7;
+    -fx-accent: #0e7c86;
+    -fx-focus-color: #2bb3c0;
+    -fx-faint-focus-color: transparent;
+}
+
+.raiz {
+    -fx-background-color: #f4fbfb;
+}
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+    -fx-background-color: linear-gradient(to right, #0e7c86, #2bb3c0);
+    -fx-padding: 14 24 14 24;
+    -fx-spacing: 2;
+}
+
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #d9f3f5;
+}
+
+/* ---------- Texto y campos ---------- */
+.etiqueta-seccion {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0e7c86;
+}
+
+.text-field, .combo-box-base {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #b7dfe2;
+}
+
+.text-field:focused {
+    -fx-border-color: #0e7c86;
+}
+
+.text-field:disabled, .combo-box-base:disabled {
+    -fx-opacity: 0.55;
+}
+
+/* ---------- Botones ---------- */
+.button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #0e7c86;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #0e7c86;
+    -fx-font-weight: bold;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #e0f4f5;
+}
+
+.boton-principal {
+    -fx-background-color: #0e7c86;
+    -fx-text-fill: white;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #0b646c;
+}
+
+.boton-peligro {
+    -fx-border-color: #c0392b;
+    -fx-text-fill: #c0392b;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #fdecea;
+}
+
+/* ---------- Tabla ---------- */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #b7dfe2;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #0e7c86;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #0e7c86;
+    -fx-size: 34px;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Un color distinto para cada estado del tratamiento */
+.table-row-cell.fila-agendado {
+    -fx-background-color: #e3f2fd;
+}
+
+.table-row-cell.fila-en-curso {
+    -fx-background-color: #fff3cd;
+}
+
+.table-row-cell.fila-finalizado {
+    -fx-background-color: #d8f3dc;
+}
+
+/* La fila seleccionada se distingue de los colores de estado */
+.table-view .table-row-cell:selected {
+    -fx-background-color: #0e7c86;
+}
+
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+/* ---------- Indicadores y mensajes ---------- */
+.indicadores {
+    -fx-background-color: #e0f4f5;
+    -fx-background-radius: 8;
+    -fx-padding: 10 16 10 16;
+}
+
+.indicador {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0b646c;
+}
+
+.mensaje {
+    -fx-text-fill: #0b646c;
+    -fx-font-style: italic;
+}
+
+.mensaje-error {
+    -fx-text-fill: #c0392b;
+    -fx-font-weight: bold;
+}
+
+.formulario {
+    -fx-background-color: #f4fbfb;
+}

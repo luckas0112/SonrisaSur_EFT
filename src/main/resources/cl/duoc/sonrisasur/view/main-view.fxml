@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="raiz" prefHeight="660.0" prefWidth="1000.0"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.sonrisasur.controller.MainController">
+   <top>
+      <VBox styleClass="encabezado">
+         <children>
+            <Label styleClass="titulo" text="SonrisaSur" />
+            <Label styleClass="subtitulo" text="Gestión de tratamientos dentales" />
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <VBox spacing="12.0">
+         <padding>
+            <Insets bottom="8.0" left="24.0" right="24.0" top="16.0" />
+         </padding>
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+               <children>
+                  <Label text="Buscar:" />
+                  <TextField fx:id="txtBuscar" promptText="Código, nombre o RUT del paciente" HBox.hgrow="ALWAYS" />
+                  <Label text="Tipo:" />
+                  <ComboBox fx:id="cmbFiltroTipo" prefWidth="160.0" />
+               </children>
+            </HBox>
+            <TableView fx:id="tablaTratamientos" VBox.vgrow="ALWAYS">
+               <columns>
+                  <TableColumn fx:id="colCodigo" prefWidth="90.0" text="Código" />
+                  <TableColumn fx:id="colTipo" prefWidth="100.0" text="Tipo" />
+                  <TableColumn fx:id="colPaciente" prefWidth="190.0" text="Paciente" />
+                  <TableColumn fx:id="colDescripcion" prefWidth="250.0" text="Descripción" />
+                  <TableColumn fx:id="colEstado" prefWidth="100.0" text="Estado" />
+                  <TableColumn fx:id="colCosto" prefWidth="130.0" text="Costo estimado" />
+               </columns>
+            </TableView>
+            <HBox spacing="40.0" styleClass="indicadores">
+               <children>
+                  <Label fx:id="lblCantidad" styleClass="indicador" text="Tratamientos registrados: 0" />
+                  <Label fx:id="lblTotal" styleClass="indicador" text="Suma de costos estimados: $0" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+   <bottom>
+      <VBox spacing="8.0">
+         <padding>
+            <Insets bottom="16.0" left="24.0" right="24.0" top="4.0" />
+         </padding>
+         <children>
+            <HBox spacing="10.0">
+               <children>
+                  <Button onAction="#onNuevo" styleClass="boton-principal" text="Nuevo tratamiento" />
+                  <Button onAction="#onEditar" text="Editar" />
+                  <Button onAction="#onVerPresupuesto" text="Ver presupuesto" />
+                  <Button onAction="#onEliminar" styleClass="boton-peligro" text="Eliminar" />
+               </children>
+            </HBox>
+            <Label fx:id="lblMensaje" styleClass="mensaje" text="" />
+         </children>
+      </VBox>
+   </bottom>
+</BorderPane>
